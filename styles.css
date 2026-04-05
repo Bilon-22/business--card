@@ -1,0 +1,80 @@
+/* BODY */
+body {
+  font-family: 'Inter', sans-serif;
+
+  /* Brand color (Spotify theme) */
+  background: linear-gradient(135deg, #1DB954, #191414);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+/* CARD */
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  width: 280px;
+
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+
+  transition: all 0.3s ease;
+  animation: fadeIn 1s ease;
+}
+
+/* HOVER EFFECT */
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+}
+
+/* IMAGE */
+.card img {
+  border-radius: 50%;
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+/* NAME (ID selector requirement) */
+#profile-name {
+  font-size: 22px;
+  margin: 10px 0;
+  color: #333;
+}
+
+/* TITLE */
+.title {
+  color: #777;
+  margin-bottom: 15px;
+}
+
+/* INFO (CLASS selector requirement) */
+.card-info {
+  margin-top: 15px;
+  padding-top: 10px;
+  border-top: 1px solid #eee;
+}
+
+.card-info p {
+  margin: 5px 0;
+  font-size: 14px;
+  color: #444;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
